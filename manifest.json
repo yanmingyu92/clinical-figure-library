@@ -1,0 +1,24 @@
+{
+  "seed": 20260921,
+  "source_digest": "e0c3785f95a6cb42d6288b05ce6acc86f2acd116dbfd98eab7993ffac10cdf49",
+  "files": {
+    "CITATION.cff": "05861b56c793e56c997afd02d0bb9a7e66a7c4ce01866a98831af7ccd53cc503",
+    "CITATION.md": "81876841c4f20b3c284cda1379cc9c5a533308a86078fbba063c24705dc96f20",
+    "data/domains.csv": "91a4b618f6d5b8f466a0ebd8ef9d2aca30e5da7952b482d8088aa935595afd0b",
+    "data/subjects.csv": "d3043765e82f71947cf41246480306971a21b5ec3c4c504b943e535e815c220c",
+    "data/tumor.csv": "6e63adf0e90f7c15622875e566ec19b263ced0b28f8e5837c52fb07a445ca6e6",
+    "examples/waterfall.py": "d182538bc4b953fc8b0e6c88cdc27776ae7b2ceda55e6e9b13658771f6b7475f",
+    "examples/waterfall.R": "3b181fcf741c4e0420927f8a17831118d06fab3b06a0fb4c451b1a7277fac2b6",
+    "LICENSE": "1194fec2afe533c3908afbf90008911cbbea59061e09b628c8bea16dacead154",
+    "NOTICE": "ce78382625abdd55e29e50a2997c16b5bcb67327b1d1fd393779882e14d7efa5",
+    "python/clinical_figures.py": "1fae98e625c12ee7e41ce9a7226b125a7322c2128b8fe9cb32d77f0dbfe99133",
+    "R/clinical_figures.R": "ddf069f92cc3762df5763c1e11c98777c2f0c3ee3baac708acfc99bdd8753773",
+    "scripts/generate_data.py": "a2bea0649098ae48c518354764446b4b3ac58e57ba1ddb5b0df4e08ed83ddc07",
+    "scripts/publish.py": "323d1bf5c6eeb2512c51dc4d5916a5084eed8b735832624b04b1b90b65066648",
+    "scripts/references.py": "347f3fdb65609828c8e5facac07395a7632d9a0f3f1453fcd31bab71cac6639f",
+    "scripts/render.py": "3f931b9ba04a8d3f826b46dc0bb21befdf9c0debfd8f084e652802a15a758bfd",
+    "scripts/render.R": "b48554ee08106a63e073ff4552e60e9d5a5afd7ba8b4347bbf8a01d6e6f634b8",
+    "scripts/verify.py": "3921dd26c18f610232badf4e146123a2a81fa27aa89af5281ad4c2e83772a1cb",
+    "scripts/verify.R": "21b111efae6447f010ed963154531a198195e33c7b1feea11f0955b69b2fe238"
+  }
+}

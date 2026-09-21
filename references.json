@@ -1,0 +1,72 @@
+[
+  {
+    "repository": "pharmaverse/tern",
+    "url": "https://github.com/pharmaverse/tern",
+    "commit": "48f633f6c653a6fedb33241cdf13df440441f755",
+    "commit_date": "2026-09-20T09:10:55Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "license_url": "https://github.com/pharmaverse/tern/tree/48f633f6c653a6fedb33241cdf13df440441f755",
+    "retrieved_utc": "2026-09-21T13:52:28.902363+00:00"
+  },
+  {
+    "repository": "LSYS/forestplot",
+    "url": "https://github.com/LSYS/forestplot",
+    "commit": "b7591e3be7004f9962fd7cd7f91aa4cac91c45fc",
+    "commit_date": "2024-07-28T07:17:14Z",
+    "archived": false,
+    "license": "MIT",
+    "license_url": "https://github.com/LSYS/forestplot/tree/b7591e3be7004f9962fd7cd7f91aa4cac91c45fc",
+    "retrieved_utc": "2026-09-21T13:52:29.612511+00:00"
+  },
+  {
+    "repository": "Merck/forestly",
+    "url": "https://github.com/Merck/forestly",
+    "commit": "bdc340c8599a9d6c0fbb14eb9ba327e4c0f656fe",
+    "commit_date": "2026-09-21T13:30:03Z",
+    "archived": false,
+    "license": "GPL-3.0",
+    "license_url": "https://github.com/Merck/forestly/tree/bdc340c8599a9d6c0fbb14eb9ba327e4c0f656fe",
+    "retrieved_utc": "2026-09-21T13:52:30.077567+00:00"
+  },
+  {
+    "repository": "openpharma/visR",
+    "url": "https://github.com/openpharma/visR",
+    "commit": "83198e41278e0e6d5aaeb7f74472922cdb6b72cd",
+    "commit_date": "2024-03-15T21:49:31Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "license_url": "https://github.com/openpharma/visR/tree/83198e41278e0e6d5aaeb7f74472922cdb6b72cd",
+    "retrieved_utc": "2026-09-21T13:52:30.480727+00:00"
+  },
+  {
+    "repository": "tgerke/ggswimlane",
+    "url": "https://github.com/tgerke/ggswimlane",
+    "commit": "4c1ca4cc2dddfc18a3d888fa1a717bcb998c2188",
+    "commit_date": "2026-07-20T20:51:41Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "license_url": "https://github.com/tgerke/ggswimlane/tree/4c1ca4cc2dddfc18a3d888fa1a717bcb998c2188",
+    "retrieved_utc": "2026-09-21T13:52:30.930734+00:00"
+  },
+  {
+    "repository": "matplotlib/matplotlib",
+    "url": "https://github.com/matplotlib/matplotlib",
+    "commit": "a0acad0712a8571509ce37b864e651255ff9a4fe",
+    "commit_date": "2026-09-19T17:39:09Z",
+    "archived": false,
+    "license": "unknown",
+    "license_url": "https://github.com/matplotlib/matplotlib/tree/a0acad0712a8571509ce37b864e651255ff9a4fe",
+    "retrieved_utc": "2026-09-21T13:52:31.238465+00:00"
+  },
+  {
+    "repository": "tidyverse/ggplot2",
+    "url": "https://github.com/tidyverse/ggplot2",
+    "commit": "4e886647b2dbc3f41a1dd072c063ce0455671cc2",
+    "commit_date": "2026-09-17T17:14:58Z",
+    "archived": false,
+    "license": "NOASSERTION",
+    "license_url": "https://github.com/tidyverse/ggplot2/tree/4e886647b2dbc3f41a1dd072c063ce0455671cc2",
+    "retrieved_utc": "2026-09-21T13:52:31.610812+00:00"
+  }
+]

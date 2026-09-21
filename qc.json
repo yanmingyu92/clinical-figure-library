@@ -1,0 +1,616 @@
+{
+  "executed_utc": "2026-09-21T14:39:54.380954+00:00",
+  "status": "pass",
+  "source_digest": "e0c3785f95a6cb42d6288b05ce6acc86f2acd116dbfd98eab7993ffac10cdf49",
+  "tolerance": {
+    "absolute": 1e-09,
+    "relative": 1e-09,
+    "counts": "exact"
+  },
+  "figures": [
+    {
+      "figure": "waterfall",
+      "rows": 35,
+      "status": "pass"
+    },
+    {
+      "figure": "forest",
+      "rows": 5,
+      "status": "pass"
+    },
+    {
+      "figure": "radar",
+      "rows": 10,
+      "status": "pass"
+    },
+    {
+      "figure": "swimmer",
+      "rows": 36,
+      "status": "pass"
+    },
+    {
+      "figure": "spider",
+      "rows": 144,
+      "status": "pass"
+    },
+    {
+      "figure": "shift",
+      "rows": 18,
+      "status": "pass"
+    }
+  ],
+  "numeric_values_compared": 974,
+  "maximum_absolute_difference": 4.973799150320701e-14,
+  "checks": [
+    {
+      "name": "Welch known answer",
+      "status": "pass"
+    },
+    {
+      "name": "Reject zero baseline",
+      "status": "pass"
+    },
+    {
+      "name": "Reject duplicate visit",
+      "status": "pass"
+    },
+    {
+      "name": "Reject out-of-range score",
+      "status": "pass"
+    },
+    {
+      "name": "Reject impossible event",
+      "status": "pass"
+    },
+    {
+      "name": "Reject unknown subject",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall columns",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall row count",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall keys subject",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall keys arm",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall estimate",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall n",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall exact n",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall rank",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall exact rank",
+      "status": "pass"
+    },
+    {
+      "name": "python waterfall svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python waterfall pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python waterfall png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r waterfall svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r waterfall pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r waterfall png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "forest columns",
+      "status": "pass"
+    },
+    {
+      "name": "forest row count",
+      "status": "pass"
+    },
+    {
+      "name": "forest keys subgroup",
+      "status": "pass"
+    },
+    {
+      "name": "forest rank",
+      "status": "pass"
+    },
+    {
+      "name": "forest exact rank",
+      "status": "pass"
+    },
+    {
+      "name": "forest n_reference",
+      "status": "pass"
+    },
+    {
+      "name": "forest exact n_reference",
+      "status": "pass"
+    },
+    {
+      "name": "forest n_investigational",
+      "status": "pass"
+    },
+    {
+      "name": "forest exact n_investigational",
+      "status": "pass"
+    },
+    {
+      "name": "forest estimate",
+      "status": "pass"
+    },
+    {
+      "name": "forest lower",
+      "status": "pass"
+    },
+    {
+      "name": "forest upper",
+      "status": "pass"
+    },
+    {
+      "name": "forest df",
+      "status": "pass"
+    },
+    {
+      "name": "python forest svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python forest pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python forest png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r forest svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r forest pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r forest png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "radar columns",
+      "status": "pass"
+    },
+    {
+      "name": "radar row count",
+      "status": "pass"
+    },
+    {
+      "name": "radar keys arm",
+      "status": "pass"
+    },
+    {
+      "name": "radar keys domain",
+      "status": "pass"
+    },
+    {
+      "name": "radar estimate",
+      "status": "pass"
+    },
+    {
+      "name": "radar n",
+      "status": "pass"
+    },
+    {
+      "name": "radar exact n",
+      "status": "pass"
+    },
+    {
+      "name": "radar missing",
+      "status": "pass"
+    },
+    {
+      "name": "radar exact missing",
+      "status": "pass"
+    },
+    {
+      "name": "radar axis_order",
+      "status": "pass"
+    },
+    {
+      "name": "radar exact axis_order",
+      "status": "pass"
+    },
+    {
+      "name": "python radar svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python radar pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python radar png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r radar svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r radar pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r radar png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer columns",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer row count",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer keys subject",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer keys arm",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer followup",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer milestone",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer ongoing",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer exact ongoing",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer rank",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer exact rank",
+      "status": "pass"
+    },
+    {
+      "name": "python swimmer svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python swimmer pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python swimmer png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r swimmer svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r swimmer pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r swimmer png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "spider columns",
+      "status": "pass"
+    },
+    {
+      "name": "spider row count",
+      "status": "pass"
+    },
+    {
+      "name": "spider keys subject",
+      "status": "pass"
+    },
+    {
+      "name": "spider keys arm",
+      "status": "pass"
+    },
+    {
+      "name": "spider week",
+      "status": "pass"
+    },
+    {
+      "name": "spider diameter",
+      "status": "pass"
+    },
+    {
+      "name": "spider change",
+      "status": "pass"
+    },
+    {
+      "name": "spider visit_n",
+      "status": "pass"
+    },
+    {
+      "name": "spider exact visit_n",
+      "status": "pass"
+    },
+    {
+      "name": "python spider svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python spider pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python spider png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r spider svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r spider pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r spider png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "shift columns",
+      "status": "pass"
+    },
+    {
+      "name": "shift row count",
+      "status": "pass"
+    },
+    {
+      "name": "shift keys arm",
+      "status": "pass"
+    },
+    {
+      "name": "shift keys baseline",
+      "status": "pass"
+    },
+    {
+      "name": "shift keys week12",
+      "status": "pass"
+    },
+    {
+      "name": "shift n",
+      "status": "pass"
+    },
+    {
+      "name": "shift exact n",
+      "status": "pass"
+    },
+    {
+      "name": "shift denominator",
+      "status": "pass"
+    },
+    {
+      "name": "shift exact denominator",
+      "status": "pass"
+    },
+    {
+      "name": "shift percent",
+      "status": "pass"
+    },
+    {
+      "name": "shift row",
+      "status": "pass"
+    },
+    {
+      "name": "shift exact row",
+      "status": "pass"
+    },
+    {
+      "name": "shift column",
+      "status": "pass"
+    },
+    {
+      "name": "shift exact column",
+      "status": "pass"
+    },
+    {
+      "name": "python shift svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python shift pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "python shift png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r shift svg artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r shift pdf artifact",
+      "status": "pass"
+    },
+    {
+      "name": "r shift png artifact",
+      "status": "pass"
+    },
+    {
+      "name": "Exclude absent follow-up",
+      "status": "pass"
+    },
+    {
+      "name": "Waterfall independent subject calculation",
+      "status": "pass"
+    },
+    {
+      "name": "Shift counts reconcile",
+      "status": "pass"
+    },
+    {
+      "name": "Shift percentages reconcile",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall export text inside canvas",
+      "status": "pass"
+    },
+    {
+      "name": "waterfall legend does not obscure data",
+      "status": "pass"
+    },
+    {
+      "name": "forest export text inside canvas",
+      "status": "pass"
+    },
+    {
+      "name": "radar export text inside canvas",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer export text inside canvas",
+      "status": "pass"
+    },
+    {
+      "name": "swimmer legend does not obscure data",
+      "status": "pass"
+    },
+    {
+      "name": "spider export text inside canvas",
+      "status": "pass"
+    },
+    {
+      "name": "spider legend does not obscure data",
+      "status": "pass"
+    },
+    {
+      "name": "shift export text inside canvas",
+      "status": "pass"
+    },
+    {
+      "name": "Executed R fixtures",
+      "status": "pass"
+    }
+  ],
+  "r_fixtures": {
+    "Welch known answer": true,
+    "Reject zero baseline": true,
+    "Reject duplicate visit": true,
+    "Reject out-of-range radar score": true,
+    "Reject impossible swimmer date": true,
+    "Reject unknown subject": true,
+    "Waterfall excludes absent follow-up": true,
+    "Waterfall independent subject calculation": true,
+    "Shift counts reconcile": true,
+    "Shift percentages reconcile": true
+  },
+  "package_quality": {
+    "status": "not-run",
+    "reason": "Existing user QC tool identity is unresolved. Numerical verification is not package risk assessment."
+  },
+  "data": {
+    "status": "pass",
+    "source": "Independent synthetic teaching data; 36 fictional participants; not CDISC Pilot"
+  },
+  "artifacts": {
+    "python/waterfall.csv": "8a534a48b1c893bfbdf3d1d37868f0bd35182d9e3947137adb58b321d4864b6a",
+    "python/waterfall.json": "e13384c3bef15b1159bb4fe12484b9955d45a8e02306dd5979ccc10e4370b921",
+    "python/waterfall.svg": "2ef732547377194d2cccab0faf87e108b6824711e7cc3fee99340f8676514d3b",
+    "python/waterfall.png": "8b3d31bee6a8d0d94a6c9359dae3685cca00bea82bd16d0c37e94e99788e9a39",
+    "python/waterfall.pdf": "b4a7cd3abb6bf592d884e32ca76ab449378b6625f59819acb8a8856cf07e3c35",
+    "python/forest.csv": "79d1348387b342251be1ca5a6adea064063b8e9d8e69fd32c3f4ec58447c9589",
+    "python/forest.json": "d538c19cdb46328388d45476f0e5263259b8f2f1b4acb799f6ead65ef8a8d4fd",
+    "python/forest.svg": "b47df24138e0a306894ce9dd72aba1e7409cdc8a747318a912f9ba72e7e406cf",
+    "python/forest.png": "8354da353600352d5c0b298467bfec9396352e79d36af1ce0bf0b677e5cd7e9d",
+    "python/forest.pdf": "b7adaf2e0301947427a4dd5d5461fe84e5c93e8979318b247d94d0b0cf89a9b3",
+    "python/radar.csv": "7f09390e926b94621ed05c1c3b2b7e5f940c3521377fea0bd0d472c6daa3e2da",
+    "python/radar.json": "820950b6dff93bf39ea9e509c21c1daa4639719f14265a5642f07c1c42f5880a",
+    "python/radar.svg": "e48d57e4fb3f4169ff7fe31007964f9f8043ba02ad624220e58898c416f2f2df",
+    "python/radar.png": "f98d4f261bb0468faac0d97f9fbce8d24c797875e3272d6d017065c9471c6625",
+    "python/radar.pdf": "965c8e2f30fb3c7d64ed1b43e5c94984f118a4e9a32296d77acffbb376838207",
+    "python/swimmer.csv": "873a2c38a94aec5f86863640a15d6b51c39ddebe36162cc76ccc3d3c9be15d15",
+    "python/swimmer.json": "6ff326d890d87963a40e289ebd5117f5b845616c0d49bc97a6161c9d3d2ec33c",
+    "python/swimmer.svg": "507da9b44133ef21708a477190c592024ade7156955b1a0d09838badfbcf6145",
+    "python/swimmer.png": "69636df7a601adfc48fccb8de6ae902bf66bf5a9f8b6a513c84c606a1ae11054",
+    "python/swimmer.pdf": "debd0a59d57969cd1311ed38ef9e32401acd88486b944648663f203731512677",
+    "python/spider.csv": "934880188071bd55073b701aefaca51847cf87df7438fd0d33051578fbe9250c",
+    "python/spider.json": "7203134be1e6296613ae2862665dfdf473f6c5ea06304fd04030b853f6e62bd4",
+    "python/spider.svg": "344197bd7f62cda451bd6392c7d78fbe928b7cf208d7d6f780c742d87e78f38b",
+    "python/spider.png": "2034ff1dd03abd1d217617f6b7ee42398973f0558cb533b8720fdee252997e59",
+    "python/spider.pdf": "ccff78c67992a7462e5fc8316a6a525bb9c9870701723229f5364169ab49c24e",
+    "python/shift.csv": "22fc1e94f8db8b02b3c0b55a7a491e0951625ae674d6a4cf36e478cfbf75471b",
+    "python/shift.json": "ed0eeb760c7a13d486e352d709ca9982e8068d39c4d932fb42239c7fc257ff34",
+    "python/shift.svg": "17921b445107b17ec090b8c780ba1de145b7e39d4f7e029fa29386a8ec5de3e8",
+    "python/shift.png": "37d742ac74d69257c5f8c871259a71123a62f18a0e9f91715fb26203a7520c97",
+    "python/shift.pdf": "e1a1b421e5d5ce5230abf76ceff34471a8760fa9dc4ba34ddd35451fda6da766",
+    "r/waterfall.csv": "be431ae2d34df21a0cd264089e9cdf8c118d94cc4fd42bc2c9e457e1d0a3a211",
+    "r/waterfall.json": "80f8182ee737f62d73e754b500fc0b2fc72b1f77e597d37e29d9b4b8ad560d1b",
+    "r/waterfall.svg": "7f162e855168d3e5ce0c2073e6da567d2e9d743c8f8caff16f0b470b0d82bf50",
+    "r/waterfall.png": "f0d0d7ee92d0ee106c7fb8c05073d9c8871dd966b599adae8934b03b0d080b7d",
+    "r/waterfall.pdf": "52574d53b6c245f6d0b17e02f735f5487ff804ed2d5299ceae7733a461c2155d",
+    "r/forest.csv": "0951ee46a76745d44c68be5bc6066b029bfd309becb9a521c0cf5b3aec0ec2d6",
+    "r/forest.json": "caebbdcc8d1c9b352e297bdbbb9d63de9f8befb7e360a2bf51ae28c06b600f34",
+    "r/forest.svg": "766addb598b3c35dea71154096ce3e63b4a1bf9d9e6f5f51c8d2b81fc7d599a2",
+    "r/forest.png": "16ed2a354fa17d8345f1295a4a340b4a77d27ad49cc9e8217f5c274fcf00a0be",
+    "r/forest.pdf": "f3c970f376bb1690374c188a1a22221d78fd249abadd4706e29d347f35273876",
+    "r/radar.csv": "48355cfbf48b1b4777310a4317b3454c35f99760646cac8bf26ae2a0de9374d2",
+    "r/radar.json": "ce1a4a12f2cd2c14f36c2d0bad660e34310d4b9422ef62c94f8f1a99dbcaa3f6",
+    "r/radar.svg": "68e5f85777cd33022f9e5f193abf81cc3e8e5b30f943e239ced572c63714bc21",
+    "r/radar.png": "5adcc1210cb2be8e94a595bd393f5459f2eddbbc862f645a9c959a3999486841",
+    "r/radar.pdf": "489bb364f83ccf66eed61be5fe42bcae0f502cc0fb4042ab4de91b582d8bad5a",
+    "r/swimmer.csv": "cc2c246746c8d794b91fab2247f8bb4e60cab309a1a04df5a8d6ca9a0e9ac620",
+    "r/swimmer.json": "64f6ab413318b461bb996d624e48df38c604a99b0818f56dffb195a83831c449",
+    "r/swimmer.svg": "c3f230ed7b660c2ba4d861274c8df358912f341f35645e6fea54e9c7fea4871d",
+    "r/swimmer.png": "77d395d8a0d94b7b088384fe4c7e4fc8018b1cc7e6fa2690a613f9adb22ed56f",
+    "r/swimmer.pdf": "73c85753c20f40cc14ce3f47e45e0291f9904ebc5f758472e65e942c0fc9a183",
+    "r/spider.csv": "3d7a955cbb62625a4f39ad6a204e7b57fdc0597704f99e149f802f83f5e3eee2",
+    "r/spider.json": "fb5d934ec04917dc12871f2adabe3fb38cc9c773f25c7b026e331d2adf12deb7",
+    "r/spider.svg": "5a27945dbdab88491427e8123ab7a13e750ac855cfebdc9e7d684c72cf374a9f",
+    "r/spider.png": "402dca58e82691317f30cac5312f03a1d6eeb51ac63901db84409911502a03fd",
+    "r/spider.pdf": "20019af22a8e3563335b3aaf6e6cdcd7e6ca10279746ae2321cca6fcbe3626ce",
+    "r/shift.csv": "f6b8686df8f970efb737366c6b743ae447334edd067ec2c78b743595c1c220c4",
+    "r/shift.json": "5d87ccf8f0487dde1f3373896f1439a88a19dad5c65f85eba8cc25080b16baa4",
+    "r/shift.svg": "bfecc4bb320aae9c93a2cf0a646902ab97810117650ac6e97a3022be5d8a58cf",
+    "r/shift.png": "6fa4ef398e5724443b5129a76fc6db6d34d0413e080742cbad574b5d884017fb",
+    "r/shift.pdf": "269cee007e9934b3a59ade29148ff6ea9695dd79ad33c296a44bd984643da35c"
+  }
+}

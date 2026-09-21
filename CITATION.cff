@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Attribution and citation are required for shared uses and outputs. Credit Jaime Yan as the original author. Personal noncommercial use only; see LICENSE."
+type: software
+title: "Clinical Figure Library: Reproducible R and Python Clinical Trial Visualizations"
+authors:
+  - family-names: Yan
+    given-names: Jaime
+    website: "https://jaimeyan.com"
+version: 0.1.0
+date-released: "2026-09-21"
+url: "https://github.com/yanmingyu92/clinical-figure-library"
+repository-code: "https://github.com/yanmingyu92/clinical-figure-library"
+license-url: "https://github.com/yanmingyu92/clinical-figure-library/blob/main/LICENSE"
+keywords:
+  - clinical trials
+  - visualization
+  - reproducible research
+  - R
+  - Python
