@@ -1,6 +1,6 @@
 # Local validation report
 
-Publication update: the owner subsequently authorized preparing a public GitHub repository and selected the Jaime Yan Personal Noncommercial Attribution License 1.0. The implementation and validation record below documents the earlier local acceptance. The current LICENSE and CITATION files supersede the original reserved-rights draft. Website deployment remains pending and separate from repository publication.
+Publication update: the owner subsequently authorized preparing a public GitHub repository and selected the Jaime Yan Personal Noncommercial Attribution License 1.0. The implementation and validation record below documents the earlier local acceptance. The current LICENSE and CITATION files supersede the original reserved-rights draft. The website was subsequently deployed and production-checked on 2026-09-21; see [live demo guide](docs/DEMO.md). Website deployment is separate from repository publication. The earlier local results below are historical; this release reran 122 Python checks, 10 R fixtures and 974 numerical comparisons successfully.
 
 Date: 2026-09-21. Scope: local repository and local Clinical Data Lab integration only. No remote repository, service registration, push or deployment was performed.
 

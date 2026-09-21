@@ -1,11 +1,20 @@
-# Website demo status
+# Explore the live demo
 
-Author and project website: **https://jaimeyan.com**
+**[Open Clinical Figure Library](https://jaimeyan.com/lab/figures.html)** · [Clinical Data Lab](https://jaimeyan.com/lab.html) · [Evidence](https://jaimeyan.com/lab/evidence.html)
 
-The Clinical Data Lab figure gallery has been implemented and tested locally: six figure pages, R/Python render switching, source copying, SVG/PNG/PDF/CSV downloads, accessible searchable/sortable tables, methods, provenance and numerical QC.
+The gallery is deployed on Jaime Yan's official website. The production pages, responsive layouts, renderer switching and downloads were checked on 2026-09-21. Website deployment and GitHub repository publication are separate operations.
 
-**The hosted gallery is pending website publication.** Publishing this repository does not deploy the website. There is no live-demo badge claiming that an unpublished page is available.
+| Template | Live example |
+|---|---|
+| Radar | [Explore the domain profile](https://jaimeyan.com/lab/figures/radar.html) |
+| Waterfall | [Explore ranked changes](https://jaimeyan.com/lab/figures/waterfall.html) |
+| Forest | [Explore effects and uncertainty](https://jaimeyan.com/lab/figures/forest.html) |
+| Swimmer | [Explore participant timelines](https://jaimeyan.com/lab/figures/swimmer.html) |
+| Spider | [Explore individual trajectories](https://jaimeyan.com/lab/figures/spider.html) |
+| Laboratory shift | [Explore paired categories](https://jaimeyan.com/lab/figures/shift.html) |
 
-The intended hosted path is `/lab/figures.html` on the author's website. Once deployment is explicitly approved and its public response and content are verified, the README can link directly to the live gallery. Until then, use the [figure gallery](../README.md#figure-gallery) and [local reproduction commands](../README.md#quick-start).
+All six templates use fictional teaching data, separate from the seven CDISC Pilot cases. Switch between precomputed R/Python renders, copy the executed source, open full-size figures and inspect searchable, sortable, paginated numerical tables. Table search changes only the displayed rows: figure and CSV downloads always contain the full example population for the selected language.
 
-The browser gallery displays verified precomputed results. It does not execute R/Python in the browser or accept patient-data uploads. Figures and shared outputs must credit and cite Jaime Yan under [LICENSE](../LICENSE).
+The browser does not execute R/Python, accept patient-data uploads or provide an analysis server. To reproduce the calculations, use the [README commands](../README.md#quick-start) and recorded environment. Package-risk QC remains **not run**; numerical agreement is a separate check.
+
+Original author: **Jaime Yan**. Personal noncommercial use only; business, employer and client use require separate written permission. Attribution and citation are mandatory when sharing outputs. See [LICENSE](../LICENSE), [NOTICE](../NOTICE), [CITATION.cff](../CITATION.cff) and [citation examples](../CITATION.md).

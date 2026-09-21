@@ -4,11 +4,11 @@
 
 **By Jaime Yan · Personal noncommercial use only · Attribution and citation required**
 
-[Jaime Yan's website](https://jaimeyan.com) · [Figure gallery](#figure-gallery) · [Quick start](#quick-start) · [Methods](SPEC.md) · [Numerical QC](qc.json) · [Cite this work](CITATION.md) · [License](LICENSE)
+**[Explore the live demo →](https://jaimeyan.com/lab/figures.html)** · [Clinical Data Lab](https://jaimeyan.com/lab.html) · [Jaime Yan's website](https://jaimeyan.com) · [Figure gallery](#figure-gallery) · [Quick start](#quick-start) · [Methods](SPEC.md) · [Numerical QC](qc.json) · [Cite this work](CITATION.md) · [License](LICENSE)
 
 Six clinical figure templates with independently executed R and Python implementations, editable native plot objects, synthetic teaching inputs and numerical verification. Follow each result from input data to methods, source code and exported figure.
 
-**Hosted demo status:** the Clinical Data Lab website gallery has been implemented and tested locally. Website publication is pending; this repository does not claim the demo is already live. Inspect the figures below and reproduce all examples locally today. The author's website is the intended destination for the hosted interactive gallery. See [demo status](docs/DEMO.md).
+Explore the [live Figure Library](https://jaimeyan.com/lab/figures.html): switch between independently executed R/Python renders, inspect numerical tables and source, and download full example outputs. The [seven CDISC Pilot cases](https://jaimeyan.com/lab.html) use a separate public test dataset. See [demo guide](docs/DEMO.md).
 
 ## Figure gallery
 
@@ -16,18 +16,18 @@ These are actual Python execution outputs, not mockups. The independently execut
 
 | Individual change | Effect and uncertainty |
 |---|---|
-| [![Waterfall: ranked individual changes](docs/gallery/python/waterfall.png)](docs/gallery/python/waterfall.png) | [![Forest: subgroup estimates and confidence intervals](docs/gallery/python/forest.png)](docs/gallery/python/forest.png) |
-| **Waterfall** — best observed change and assessment counts; no implied RECIST classification. | **Forest** — mean differences and Welch intervals, with each subgroup's complete-pair denominator. |
+| [![Waterfall: ranked individual changes](docs/gallery/python/waterfall.png)](https://jaimeyan.com/lab/figures/waterfall.html) | [![Forest: subgroup estimates and confidence intervals](docs/gallery/python/forest.png)](https://jaimeyan.com/lab/figures/forest.html) |
+| **[Waterfall demo](https://jaimeyan.com/lab/figures/waterfall.html)** — best observed change and assessment counts; no implied RECIST classification. | **[Forest demo](https://jaimeyan.com/lab/figures/forest.html)** — mean differences and Welch intervals, with each subgroup's complete-pair denominator. |
 
 | Multidomain profile | Participant timeline |
 |---|---|
-| [![Radar: fixed symptom-domain axes](docs/gallery/python/radar.png)](docs/gallery/python/radar.png) | [![Swimmer: follow-up and assessment markers](docs/gallery/python/swimmer.png)](docs/gallery/python/swimmer.png) |
-| **Radar** — fixed 0–100 scales, common direction and separate n per spoke. | **Swimmer** — observed duration, assessment and ongoing follow-up use distinct marks. |
+| [![Radar: fixed symptom-domain axes](docs/gallery/python/radar.png)](https://jaimeyan.com/lab/figures/radar.html) | [![Swimmer: follow-up and assessment markers](docs/gallery/python/swimmer.png)](https://jaimeyan.com/lab/figures/swimmer.html) |
+| **[Radar demo](https://jaimeyan.com/lab/figures/radar.html)** — fixed 0–100 scales, common direction and separate n per spoke. | **[Swimmer demo](https://jaimeyan.com/lab/figures/swimmer.html)** — observed duration, assessment and ongoing follow-up use distinct marks. |
 
 | Longitudinal change | Laboratory categories |
 |---|---|
-| [![Spider: individual trajectories with missing visits](docs/gallery/python/spider.png)](docs/gallery/python/spider.png) | [![Laboratory shift: paired category counts](docs/gallery/python/shift.png)](docs/gallery/python/shift.png) |
-| **Spider** — individual trajectories with gaps; no interpolation. | **Shift** — complete nine-cell matrices with paired-arm denominators. |
+| [![Spider: individual trajectories with missing visits](docs/gallery/python/spider.png)](https://jaimeyan.com/lab/figures/spider.html) | [![Laboratory shift: paired category counts](docs/gallery/python/shift.png)](https://jaimeyan.com/lab/figures/shift.html) |
+| **[Spider demo](https://jaimeyan.com/lab/figures/spider.html)** — individual trajectories with gaps; no interpolation. | **[Shift demo](https://jaimeyan.com/lab/figures/shift.html)** — complete nine-cell matrices with paired-arm denominators. |
 
 Every figure is also exported as SVG and PDF when you run the examples. CSV/JSON preserve unrounded values. Sharing figures or tables requires the [Jaime Yan credit and citation](CITATION.md).
 
