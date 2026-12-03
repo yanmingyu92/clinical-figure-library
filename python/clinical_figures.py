@@ -1,5 +1,4 @@
-# Copyright (c) 2026 Jaime Yan. Personal noncommercial use only.
-# Attribution and citation required; see LICENSE and CITATION.cff.
+# Copyright (c) 2026 Jaime Yan. Licensed under the Apache License, Version 2.0.
 """Explicit clinical figure contracts, with editable Matplotlib return values."""
 import math
 import numpy as np
@@ -114,7 +113,7 @@ def decorate(fig, kind, subtitle, note):
     fig.suptitle(TITLES[kind], x=.065, y=.965, ha="left", fontsize=19, weight="bold")
     fig.text(.065,.908,subtitle,fontsize=10,color="#69635B")
     fig.text(.065,.034,"SYNTHETIC TEACHING DATA  |  "+note,fontsize=8,color="#69635B")
-    fig.text(.065,.012,"Jaime Yan | Clinical Figure Library v0.1.0 | Personal noncommercial use | Cite the repository",fontsize=7,color="#69635B")
+    fig.text(.065,.012,"Jaime Yan | Clinical Figure Library v0.1.0 | Apache-2.0 | Cite the repository",fontsize=7,color="#69635B")
 
 def draw(kind, data):
     """Return an editable Figure. All calculations happen in prepare(), not here."""

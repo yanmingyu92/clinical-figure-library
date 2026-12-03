@@ -2,6 +2,8 @@
 
 Publication update: the owner subsequently authorized preparing a public GitHub repository and selected the Jaime Yan Personal Noncommercial Attribution License 1.0. The implementation and validation record below documents the earlier local acceptance. The current LICENSE and CITATION files supersede the original reserved-rights draft. The website was subsequently deployed and production-checked on 2026-09-21; see [live demo guide](docs/DEMO.md). Website deployment is separate from repository publication. The earlier local results below are historical; this release reran 122 Python checks, 10 R fixtures and 974 numerical comparisons successfully.
 
+On 2026-12-03, the author changed the project license to Apache-2.0.
+
 Date: 2026-09-21. Scope: local repository and local Clinical Data Lab integration only. No remote repository, service registration, push or deployment was performed.
 
 ## Delivered
@@ -39,6 +41,6 @@ The initial R locale warnings were avoided for final runs using the process-loca
 
 This is a source library, not a packaged CRAN/PyPI release. API validation currently follows the explicit bundled data contract rather than arbitrary ADaM mapping. Mobile users can use the numerical table or open the full-size vector to read dense labels. Synthetic tumor diameters do not establish RECIST response, and subgroup results are exploratory teaching examples.
 
-The existing user package-QC tool has not been uniquely identified, so package-risk assessment is **not run**. Numerical agreement and presentation checks do not substitute for package-risk review or regulatory validation. The current original-code license permits personal noncommercial use with mandatory Jaime Yan attribution and citation; business use requires separate written permission. No 'state of the art' superiority claim was made without a comparative benchmark.
+The existing user package-QC tool has not been uniquely identified, so package-risk assessment is **not run**. Numerical agreement and presentation checks do not substitute for package-risk review or regulatory validation. No 'state of the art' superiority claim was made without a comparative benchmark.
 
 Raw execution logs and screenshots are local evidence under the repository's ignored `evidence/` directory and the website's `tools/clinical-data-lab/evidence/`, never under the public website assets.

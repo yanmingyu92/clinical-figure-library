@@ -17,4 +17,4 @@ All six templates use fictional teaching data, separate from the seven CDISC Pil
 
 The browser does not execute R/Python, accept patient-data uploads or provide an analysis server. To reproduce the calculations, use the [README commands](../README.md#quick-start) and recorded environment. Package-risk QC remains **not run**; numerical agreement is a separate check.
 
-Original author: **Jaime Yan**. Personal noncommercial use only; business, employer and client use require separate written permission. Attribution and citation are mandatory when sharing outputs. See [LICENSE](../LICENSE), [NOTICE](../NOTICE), [CITATION.cff](../CITATION.cff) and [citation examples](../CITATION.md).
+**Jaime Yan** created the Clinical Figure Library. The repository is licensed under Apache-2.0. If you share figures or tables made with the library, please cite the version you used. See [LICENSE](../LICENSE), [NOTICE](../NOTICE), [CITATION.cff](../CITATION.cff) and [citation examples](../CITATION.md).

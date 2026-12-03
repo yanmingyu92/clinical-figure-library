@@ -1,7 +1,6 @@
 # Cite this work
 
-**Original author: Jaime Yan. Attribution and citation are required, not optional.**
-Personal noncommercial use is permitted under [LICENSE](LICENSE). Business use is not permitted without separate written permission. Keeping a citation does not make prohibited business use permissible.
+**Jaime Yan** created the Clinical Figure Library and licenses it under [Apache-2.0](LICENSE). If you use the library, please cite it using the reference below.
 
 ## Reference
 
@@ -11,9 +10,9 @@ If you use a later version or a modified checkout, report the actual version or 
 
 ## Figure or table credit
 
-> Created with Clinical Figure Library v0.1.0 by Jaime Yan. https://github.com/yanmingyu92/clinical-figure-library. Personal noncommercial use under the project license.
+> Created with Clinical Figure Library v0.1.0 by Jaime Yan. https://github.com/yanmingyu92/clinical-figure-library. Licensed under Apache-2.0.
 
-For an adaptation, begin with “Adapted from Clinical Figure Library by Jaime Yan” and describe your changes. Keep the full citation in a manuscript's reference list when one is present. Credit may be placed in a legible caption or adjacent note; it does not have to be embedded inside every plotted panel.
+For an adaptation, a suggested credit is “Adapted from Clinical Figure Library by Jaime Yan,” followed by a description of your changes. A caption or an adjacent note can carry this credit. For a manuscript, please include the full citation in the reference list.
 
 ## BibTeX
 

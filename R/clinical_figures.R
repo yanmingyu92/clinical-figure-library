@@ -1,5 +1,4 @@
-# Copyright (c) 2026 Jaime Yan. Personal noncommercial use only.
-# Attribution and citation required; see LICENSE and CITATION.cff.
+# Copyright (c) 2026 Jaime Yan. Licensed under the Apache License, Version 2.0.
 # Explicit figure contracts; functions return editable ggplot objects.
 library(ggplot2)
 arms <- c("Reference", "Investigational")
@@ -171,7 +170,7 @@ draw_figure <- function(kind,data) {
   } else stop("Unknown figure kind")
   # Apply the common theme first; retain plot-specific theme overrides.
   local_theme<-p$theme;p<-p+theme_clinical()+local_theme
-  p<-p+labs(title=titles[[kind]],subtitle=subtitle,caption=paste("SYNTHETIC TEACHING DATA |",note,"\nJaime Yan | Clinical Figure Library v0.1.0 | Personal noncommercial use | Cite the repository"))
+  p<-p+labs(title=titles[[kind]],subtitle=subtitle,caption=paste("SYNTHETIC TEACHING DATA |",note,"\nJaime Yan | Clinical Figure Library v0.1.0 | Apache-2.0 | Cite the repository"))
   if(kind %in% c("radar","swimmer","spider"))p<-p+scale_colour_manual(values=palette,breaks=arms)
   if(kind %in% c("radar","waterfall"))p<-p+scale_fill_manual(values=palette,breaks=arms)
   if(kind %in% c("radar","spider"))p<-p+scale_linetype_manual(values=c(Reference="solid",Investigational="dashed"),breaks=arms)
