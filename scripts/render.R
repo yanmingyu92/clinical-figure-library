@@ -1,5 +1,4 @@
-# Copyright (c) 2026 Jaime Yan. Personal noncommercial use only.
-# Attribution and citation required; see LICENSE and CITATION.cff.
+# Copyright (c) 2026 Jaime Yan. Licensed under the Apache License, Version 2.0.
 # Execute the R implementation independently of Python results.
 source("R/clinical_figures.R")
 frames<-setNames(lapply(c("subjects","tumor","domains"),function(k)read.csv(paste0("data/",k,".csv"),na.strings="",stringsAsFactors=FALSE)),c("subjects","tumor","domains"))

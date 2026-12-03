@@ -1,5 +1,4 @@
-# Copyright (c) 2026 Jaime Yan. Personal noncommercial use only.
-# Attribution and citation required; see LICENSE and CITATION.cff.
+# Copyright (c) 2026 Jaime Yan. Licensed under the Apache License, Version 2.0.
 """Run from repository root: python examples/waterfall.py."""
 from pathlib import Path
 import sys

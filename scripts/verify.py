@@ -1,5 +1,4 @@
-# Copyright (c) 2026 Jaime Yan. Personal noncommercial use only.
-# Attribution and citation required; see LICENSE and CITATION.cff.
+# Copyright (c) 2026 Jaime Yan. Licensed under the Apache License, Version 2.0.
 """Compare unrounded independently calculated tables and record artifact hashes."""
 from pathlib import Path
 import sys, json, hashlib, math, subprocess

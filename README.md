@@ -2,7 +2,7 @@
 
 ### Reproducible clinical trial visualizations in R and Python
 
-**By Jaime Yan · Personal noncommercial use only · Attribution and citation required**
+**By Jaime Yan · [Apache-2.0](LICENSE)**
 
 **[Explore the live demo →](https://jaimeyan.com/lab/figures.html)** · [Clinical Data Lab](https://jaimeyan.com/lab.html) · [Jaime Yan's website](https://jaimeyan.com) · [Figure gallery](#figure-gallery) · [Quick start](#quick-start) · [Methods](SPEC.md) · [Numerical QC](qc.json) · [Cite this work](CITATION.md) · [License](LICENSE)
 
@@ -29,7 +29,7 @@ These are actual Python execution outputs, not mockups. The independently execut
 | [![Spider: individual trajectories with missing visits](docs/gallery/python/spider.png)](https://jaimeyan.com/lab/figures/spider.html) | [![Laboratory shift: paired category counts](docs/gallery/python/shift.png)](https://jaimeyan.com/lab/figures/shift.html) |
 | **[Spider demo](https://jaimeyan.com/lab/figures/spider.html)** — individual trajectories with gaps; no interpolation. | **[Shift demo](https://jaimeyan.com/lab/figures/shift.html)** — complete nine-cell matrices with paired-arm denominators. |
 
-Every figure is also exported as SVG and PDF when you run the examples. CSV/JSON preserve unrounded values. Sharing figures or tables requires the [Jaime Yan credit and citation](CITATION.md).
+Every figure is also exported as SVG and PDF when you run the examples. CSV/JSON preserve unrounded values. If you share a figure or table, please [cite Jaime Yan’s work](CITATION.md).
 
 ## Quick start
 
@@ -54,7 +54,7 @@ If the local R locale environment is unsupported, set `LC_ALL=C` for that proces
 
 ## Reuse the plotting functions
 
-For permitted personal noncommercial work, add `python/` to your Python import path:
+To reuse the Python templates, add `python/` to your import path.
 
 ```python
 from clinical_figures import prepare, draw
@@ -87,15 +87,15 @@ The returned Matplotlib Figure / ggplot object remains editable. `prepare` perfo
 
 Existing ggplot2 and Matplotlib engines are reused directly. tern, forestplot and other clinical libraries informed design but are not claimed as installed integrations. See [REFERENCES.md](REFERENCES.md) and [pinned upstream metadata](references.json).
 
-## License and required citation
+## License and citation
 
-The **Jaime Yan Personal Noncommercial Attribution License 1.0** permits personal noncommercial use, including self-study, unpaid teaching and independent noncommercial research. **Business use is not permitted**, including use for an employer or client, consulting, commercial trial deliverables and paid products or services, without separate written permission.
+The Clinical Figure Library is licensed under the [Apache License, Version 2.0](LICENSE) (Apache-2.0). Section 4 covers redistribution and preservation of notices. See [NOTICE](NOTICE) for the project’s attribution notice.
 
-Identify **Jaime Yan as the original author**, retain the license and notices, and cite this work when sharing figures, tables, adaptations, reports or publications. Citation does not waive the noncommercial restriction. This is source-available software under a custom license, not an OSI-approved open-source license. Read [LICENSE](LICENSE) for the full terms.
+If you share a figure, table, adaptation, report or publication that uses these templates, please cite **Jaime Yan**, the original author, and include the version or commit you used.
 
 > Yan, Jaime. (2026). *Clinical Figure Library: Reproducible R and Python Clinical Trial Visualizations* (Version 0.1.0) [Computer software]. https://github.com/yanmingyu92/clinical-figure-library
 
-Use [CITATION.cff](CITATION.cff) or [BibTeX and figure-credit examples](CITATION.md). Report the actual version or commit used. Contact Jaime Yan through [jaimeyan.com](https://jaimeyan.com) for permission outside the license.
+Use [CITATION.cff](CITATION.cff) or [BibTeX and figure-credit examples](CITATION.md).
 
 ## Website integration
 
